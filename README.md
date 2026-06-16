@@ -5,7 +5,7 @@ The assistant uses Claude Sonnet from Anthropic to generate structured market re
 and fetch live market data from Binance through tool calling.
 
 Built as a companion project for the Medium article:
-**"Building a Binance-Powered Crypto Trading Assistant with Spring AI"**
+**[AI-Powered Trading Assistant with Spring AI and Binance API](https://medium.com/@meryemarroussi/ai-powered-trading-assistant-with-spring-ai-and-binance-api-4bd444a4bbfb)**
 
 ---
 
